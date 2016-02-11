@@ -7,7 +7,7 @@ tv:NarsuMan
 
 
 
-## XXXXXX-palvelun/ohjelmiston vaatimusmäärittely
+## Petcapsulen vaatimusmäärittely
 
 Dokumentin versionumero X.Y
 
