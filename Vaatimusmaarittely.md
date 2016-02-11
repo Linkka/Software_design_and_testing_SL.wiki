@@ -11,7 +11,7 @@ Salattu/Julkinen
 
 Kuka omistaa dokumentin?
 
-
+Sami Lindroos
 
 ## Sisältö
 
