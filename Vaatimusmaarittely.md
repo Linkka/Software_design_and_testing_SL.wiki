@@ -9,8 +9,6 @@ Salattu/Julkinen
 
 ### Oikeudet
 
-Kuka omistaa dokumentin?
-
 Sami Lindroos
 
 ## Sisältö
