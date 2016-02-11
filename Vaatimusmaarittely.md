@@ -15,6 +15,18 @@ Sami Lindroos
 
 Sisällysluettelo ?
 
+* Johatus
+* Lyhyt tuote/palvelukuvaus/asiakastarina
+* Tilaaja
+* Toimittaja
+* Aikataulu
+* Palvelun/ohjelmiston tunnistetut sidosryhmät ja asiakkaat
+* Sidosryhmät
+* Asiakasprofiilit
+* Sidosryhmäkartta
+* 
+* 
+* 
 
 ## Johdatus
 
